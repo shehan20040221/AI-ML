@@ -1,0 +1,7 @@
+# Portable requirements (Python 3.9+; CPU or CUDA build of PyTorch). Google Colab already has all of these.
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.7
+notebook>=7.0
